@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "filterferify",
+        "uuid": 12161538,
+        "checksum": "yudb0r9"
+    },
+    "settings": {
+        "retries": 3,
+        "enabled": true,
+        "mode": "staging"
+    }
+}
